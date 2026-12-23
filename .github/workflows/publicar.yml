@@ -7,7 +7,7 @@
 # proveniencia que amarra aquele binario a este commit e a esta corrida.
 #
 # Nota: este ficheiro so' esta' activo no repositorio PUBLICO do agente
-# (brunojabernardo/poolsync-agent), onde a pasta `agent/` e' a raiz. No
+# (brunojabernardo/billiardsync-agent), onde a pasta `agent/` e' a raiz. No
 # repositorio da app fica adormecido, que e' o que se quer.
 name: Publicar o agente
 
@@ -62,7 +62,7 @@ jobs:
           Write-Host "SHA-256: $h"
 
       # A declaracao de proveniencia: quem quiser confirma com
-      #   gh attestation verify BilliardSyncAgent.exe -R brunojabernardo/poolsync-agent
+      #   gh attestation verify BilliardSyncAgent.exe -R brunojabernardo/billiardsync-agent
       - name: Assinar a proveniencia
         uses: actions/attest-build-provenance@v2
         with:

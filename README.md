@@ -31,7 +31,7 @@ E há uma declaração de proveniência assinada pelo GitHub, que amarra o biná
 ao commit e à corrida que o produziram:
 
 ```bash
-gh attestation verify BilliardSyncAgent.exe -R brunojabernardo/poolsync-agent
+gh attestation verify BilliardSyncAgent.exe -R brunojabernardo/billiardsync-agent
 ```
 
 **O aviso do Windows.** Enquanto a aplicação não tiver assinatura de código, o
